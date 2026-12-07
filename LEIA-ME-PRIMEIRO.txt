@@ -1,0 +1,39 @@
+MESA DO MESTRE — BETA 0.2
+Cópia do projeto atual em 7 de dezembro de 2026.
+
+O QUE ESTÁ INCLUÍDO
+- Telas, estilos e navegação do app em português.
+- Personagens, classes e clãs.
+- Campanhas, entrada por código e participação de até seis jogadores.
+- Telas de conta e acesso como convidado.
+- Ícones, tela de abertura e instalação pelo navegador no celular e Windows.
+- Ajustes mais recentes de visual para computador.
+- Testes existentes, dependências declaradas e arquivos SQL da estrutura.
+- Notas do projeto em AGENTS.md e pendências registradas em roadmap.md.
+
+IMPORTANTE
+Este ZIP é uma cópia do código do projeto, não um instalador APK ou EXE.
+Para jogar ou instalar pelo navegador, use:
+https://beta-playground-arcade.lovable.app
+O ZIP contém o estado atual do editor; o endereço publicado pode depender da publicação das últimas alterações.
+
+NÃO INCLUÍDO
+- Dados salvos de jogadores, contas, personagens e campanhas reais.
+- Senhas, chaves privadas, sessões e o arquivo .env.
+- Histórico interno do Git, dependências instaladas e arquivos temporários.
+- Configuração da instância de hospedagem e das opções de entrada.
+Este arquivo não é uma cópia completa dos dados do Lovable Cloud.
+O SQL incluído descreve a estrutura do app; não contém os registros dos jogadores.
+
+PARA CONTINUAR O PROJETO
+Um desenvolvedor pode instalar as dependências com bun install e iniciar com bun run dev.
+Os testes são executados com bun run test.
+Fora do ambiente atual, será necessário configurar hospedagem, conexão com Lovable Cloud,
+variáveis de ambiente e opções de entrada. Consulte AMBIENTE.example.txt.
+Ao importar em outro projeto Lovable, mantenha as integrações e variáveis geradas pelo
+projeto de destino; não reutilize as configurações de conexão do projeto original.
+
+LIMITAÇÕES E PENDÊNCIAS
+O Compêndio continua indisponível (Em breve).
+O arquivo não confirma publicação das últimas alterações nem instalação em aparelhos reais.
+A cópia preserva os testes existentes; eles não foram executados novamente para esta exportação.

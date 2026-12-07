@@ -1,0 +1,10 @@
+CONFIGURAÇÃO DE AMBIENTE — SEM VALORES
+Os seguintes nomes são usados pelo código. Solicite a configuração do ambiente de destino.
+Não compartilhe senhas ou chaves privadas neste arquivo.
+
+Cliente: VITE_SUPABASE_URL, VITE_SUPABASE_PUBLISHABLE_KEY, VITE_SUPABASE_PROJECT_ID
+Servidor: SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY
+Migrações: LOVABLE_DB_MIGRATION_URL (apenas quando disponibilizado pelo ambiente)
+
+Os nomes acima são identificadores técnicos mantidos no código do Lovable Cloud.
+Nenhuma credencial de acesso está incluída neste pacote.
